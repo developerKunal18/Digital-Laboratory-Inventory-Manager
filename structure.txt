@@ -1,0 +1,42 @@
+## Features
+- Add, update, and delete laboratory items.
+- Store item name, category, quantity, and unit.
+- Maintain unique item codes.
+- Track supplier and purchase details.
+- Issue items to students or staff.
+- Record returned items.
+- Prevent issuing more items than available.
+- Set minimum stock levels.
+- Identify low-stock items.
+- Search and filter inventory.
+- View issue and return history.
+- Generate inventory reports.
+- Export inventory and transaction history to CSV.
+- Store records locally using JSON.
+
+## Technologies Used
+- Python
+- JSON
+- CSV
+- Object-Oriented Programming
+- File Handling
+- DateTime
+- Input Validation
+
+## Project Structure
+Laboratory_Inventory_Manager/
+│
+├── main.py
+├── laboratory_manager.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   └── .gitkeep
+│
+├── exports/
+│   └── .gitkeep
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
